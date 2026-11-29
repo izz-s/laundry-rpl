@@ -1,0 +1,1 @@
+@if($data->hasPages())<div class="pagination"><span>Halaman {{$data->currentPage()}} / {{$data->lastPage()}} · {{$data->total()}} data</span>@if($data->previousPageUrl())<a class="button secondary" href="{{$data->previousPageUrl()}}">Sebelumnya</a>@endif @if($data->nextPageUrl())<a class="button secondary" href="{{$data->nextPageUrl()}}">Berikutnya</a>@endif</div>@endif
